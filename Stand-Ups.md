@@ -2,7 +2,7 @@ This page provides links to the various stand up records and major weekly meetin
 
 ## Stand-up Records
 
-[Week 9 Stand-Up](Week-9-Stand-Up)
+[Week 9 Stand-Up](https://github.com/Dabbyyyy/DECO3500-table-18/wiki/Week-9-Stand%E2%80%90Up)
 
 ## Team Meeting Notes
 
