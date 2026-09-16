@@ -1,14 +1,8 @@
-This page provides an overview of the team's stand-up records and provides links to the relevant project documentation.
-
-**Stand-up records** document the team's progress, decisions, issues, and next steps throughout the design and development process.
+This page provides links to the various stand up records and major weekly meetings throughout the semester that document the team's progress, decisions, issues, and next steps throughout the design and development process.
 
 ## Stand-up Records
 
-### Week 9 Stand-up
-
-The Week 9 stand-up records the team's current project state, research and prototype progress, identified issues or changes, and planned next steps.
-
-[Go to Week 9 Stand-up](Week-9-Stand-up)
+[Week 9 Stand-up](Week-9-Stand-up)
 
 ## Team Meeting Notes
 
