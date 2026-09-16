@@ -2,7 +2,7 @@ This page provides links to the various stand up records and major weekly meetin
 
 ## Stand-up Records
 
-[Week 9 Stand-up](Week-9-Stand-up)
+[Week 9 Stand-Up](Week-9-Stand-Up)
 
 ## Team Meeting Notes
 
