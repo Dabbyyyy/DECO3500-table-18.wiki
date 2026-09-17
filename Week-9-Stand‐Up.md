@@ -12,10 +12,11 @@ Based on our user research, our current design direction focuses on helping stud
 
 ### Research Completed
 
-- Literature research
-- User interviews
+- Literature Research
+- User Interviews
 - Thematic Analysis
-- Initial synthesis of user needs and opportunities within the domain
+- Ethical Considerations
+- Initial Synthesis of User Needs and Opportunities Within the Domain
 
 ### Key Findings
 
