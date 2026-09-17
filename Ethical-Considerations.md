@@ -28,18 +28,27 @@ The app is intended to stay mostly in the background during cooking so that user
 
 ## 2. Stakeholders
 
-The main stakeholders affected by our design include:
+### Primary Stakeholders
 
-- Students using the app to cook together
-- Students with different levels of cooking experience
-- Students from different cultural backgrounds
-- Users with dietary requirements or food allergies
-- Users with different accessibility needs
-- Housemates sharing the kitchen space
-- The design and development team
-- Recipe or food information providers
+Our primary stakeholders are **students who experience difficulty knowing what to do and how to participate when cooking together with other people**.
 
-Some people may also be indirectly affected even if they are not actively using the app. For example, other housemates may be affected by how a cooking group uses the shared kitchen.
+This may include students who:
+
+- Are unsure about what task they should do during collaborative cooking.
+- Do not know when they should start or move to the next task.
+- Find it difficult to understand what other people are currently doing.
+- Are unsure when or how they should help another person.
+- Have limited cooking experience and may need more guidance.
+- Find it difficult to coordinate multiple cooking tasks with other people.
+- Want to participate but may feel unsure about how they can contribute to the group.
+
+The main experience we want to support is therefore not simply **"students cooking together"**, but specifically **helping people feel more aware, confident and involved during collaborative cooking**.
+
+### Secondary Stakeholders
+
+Secondary stakeholders may include more experienced cooks who are cooking with these users. They may already understand what needs to be done, but can still benefit from better awareness of the group's tasks and progress.
+
+Other housemates sharing the kitchen may also be indirectly affected by the collaborative cooking activity, particularly when multiple people are using the same kitchen space.
 
 ## 3. Our Design Intentions
 
