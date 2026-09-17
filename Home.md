@@ -14,4 +14,4 @@ Documentation of the ethical considerations relevant to our project, including c
 
 ### [Stand Ups](https://github.com/Dabbyyyy/DECO3500-table-18/wiki/Stand-Ups)
 
-A record of the team's ongoing stand-up meetings, including project progress, decisions, issues, and next steps. Week-9's stand-up has its own [dedicated page]
+A record of the team's ongoing stand-up meetings, including project progress, decisions, issues, and next steps. Week-9's stand-up has its own [dedicated page](https://github.com/Dabbyyyy/DECO3500-table-18/wiki/Week-9-Stand%E2%80%90Up)
