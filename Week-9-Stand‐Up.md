@@ -41,29 +41,50 @@ Based on our research, the current prototype is being developed around the follo
 | --- | --- |
 | R1 | Support multiple students participating in the same cooking session. |
 | R2 | Provide an initial division of cooking tasks between participants. |
-| R3 | Allow participants to adjust task assignments when necessary. |
+| R3 | Provide clear individual tasks while allowing participants to adjust or swap task assignments when necessary.|
 | R4 | Allow participants to see the progress of the overall cooking session. |
 | R5 | Provide individual cooking instructions for each participant. |
 | R6 | Support hands-free interaction while cooking. |
 | R7 | Support participants in helping one another after completing their own task. |
 | R8 | Consider the physical constraints of shared kitchen environments. |
+| R9 | Provide timely notifications or prompts when tasks or shared cooking milestones require attention. |
+| R10 | Avoid unintended interaction between multiple participants' devices in the same physical kitchen. |
+
 
 ---
 
 ## 4. Prototype Progress
 
+### High-Fidelity Prototype
+
+A high-fidelity Figma prototype has now been developed for the currently confirmed pages and core interactions of the proposed experience.
+
+The prototype represents the current visual and interaction design direction following our research, experience requirements, and earlier low-fidelity prototype work.
+
+The prototype currently explores the following:
+
+- Personalised cooking assistant interaction
+- Cooking lobby
+- Meal selection and preferences
+- Task assignment and swapping
+- Individual cooking instructions
+- Hands-free interaction
+- Helping other participants
+- Shared group progress
+
+Source: [Figma High-Fidelity Prototype](https://www.figma.com/design/3OTwrEJZ7nNwccutJz0rSv/Table-18)
+
 ### Low-Fidelity Prototype
 
 We created an initial low-fidelity prototype in OneNote to explore the proposed cooking experience.
 
-The prototype currently explores:
+The prototype currently explores the following:
 
 - Kitchen scanning and recommended cooking arrangements
 - Personalised cooking assistant interaction
 - Cooking lobby
 - Meal selection and preferences
-- Task assignment
-- Task swapping
+- Task assignment and swapping
 - Individual cooking instructions
 - Hands-free "Next step" interaction
 - Helping other participants
@@ -73,9 +94,9 @@ Source: [Low-Fidelity Prototype](../design/low-fidelity-prototype/)
 
 ---
 
-## 5. Design Changes
+## Design Changes
 
-The low-fidelity prototype led to several changes to the initial concept.
+Both the low and high fidelity prototypes led to several changes to the initial concept.
 
 ### Task Assignment
 
@@ -91,11 +112,11 @@ The prototype currently identifies a gap in how users find and connect with thei
 
 ---
 
-## 6. Evaluation Progress
+## Evaluation Progress
 
 ### Evaluation Focus
 
-The low-fidelity prototype is being evaluated to understand:
+Both the prototypes are being evaluated to understand:
 
 - Whether users understand the cooking lobby and session workflow.
 - Whether users understand how tasks are assigned.
@@ -111,7 +132,7 @@ Source: [Prototype Evaluation](../evaluation/evaluation.md)
 
 ---
 
-## 7. Open Issues and Questions
+## Open Issues and Questions
 
 The following issues remain under investigation:
 
@@ -125,7 +146,7 @@ The following issues remain under investigation:
 
 ---
 
-## 8. Current Prototype Development
+## Current Prototype Development
 
 ### Currently Being Explored
 
@@ -143,7 +164,6 @@ The following issues remain under investigation:
 
 - Kitchen scanning
 - Physical kitchen arrangement recommendations
-- Voice personalisation
 - Automated task generation
 - Finding nearby friends
 
@@ -163,10 +183,10 @@ The following issues remain under investigation:
 
 ## 10. Next Steps
 
-- Conduct further high fidelity prototype in Figma and evaluate it.
+- Conduct further high fidelity interactable prototype in Figma and evaluate it.
 - Finalise the core interaction flow of the app.
 - Determine which features are core to the proof-of-concept.
-- Begin development of the functional prototype in react.
+- Continue the initial development of the functional prototype in react.
 
 ---
 
