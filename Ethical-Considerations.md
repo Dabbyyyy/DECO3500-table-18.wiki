@@ -2,11 +2,11 @@
 
 ## Overview
 
-ktchn is a collaborative cooking application designed to help university students coordinate cooking tasks, communicate with group members, and follow cooking instructions together.
+Since ktchn is designed to help students cook together, we need to consider more than just how the app works. We also need to think about how it affects users, especially when it comes to privacy, accessibility, safety, and fairness.
 
-As the application involves shared information, voice interactions, recipe recommendations, and real-time collaboration, several ethical considerations were identified throughout its design and development.
+Our app includes features such as real-time group progress, task assignments, voice commands, recipe recommendations, and a shared meal feed. While these features aim to make collaborative cooking easier, they also introduce some ethical concerns that need to be considered.
 
-Our main priorities are **user privacy, informed consent, accessibility, fairness, physical safety, and responsible use of technology**.
+This page explains the main ethical issues we identified, how we considered them in our design, and what could be improved in future development.
 
 ---
 
@@ -14,23 +14,25 @@ Our main priorities are **user privacy, informed consent, accessibility, fairnes
 
 ### Ethical Concern
 
-ktchn uses Firebase Realtime Database to synchronise information between group members, including names, cooking preferences, task assignments, and cooking progress.
+ktchn uses Firebase Realtime Database to keep information updated between group members. This includes users' names, cooking preferences, assigned tasks, and cooking progress.
 
-Although this information is not necessarily highly sensitive, dietary requirements may reveal personal information about a user's health, religion, or lifestyle.
+Although most of this information is not highly sensitive, some details, such as dietary requirements, could reveal personal information about someone's health, religion, or lifestyle.
+
+We need to make sure that users' information is handled responsibly and is not unnecessarily shared with others.
 
 ### Design Considerations
 
-- Collect only information necessary for the cooking experience.
-- Avoid requiring unnecessary personal details.
-- Use room codes to organise group sessions rather than publicly displaying all users.
-- Limit access to shared cooking information to the appropriate group members.
-- Consider how cooking preferences and session information should be stored and deleted.
+- Only collect information that is needed for the cooking experience.
+- Avoid asking users for unnecessary personal details.
+- Use room codes so users can join specific cooking groups.
+- Consider who should be able to access shared group information.
+- Avoid keeping user information longer than necessary.
 
-### Current Limitations and Future Improvements
+### Future Improvements
 
-The prototype uses Firebase for real-time synchronisation, but this alone does not guarantee that all information is securely protected.
+Although Firebase allows us to synchronise information between devices, we still need to make sure the data is properly protected.
 
-Future development should review Firebase security rules, implement appropriate access controls, and establish clear data retention and deletion procedures.
+In future development, we would review Firebase security rules, improve access controls, and consider automatically deleting old cooking sessions.
 
 ---
 
@@ -38,23 +40,25 @@ Future development should review Firebase security rules, implement appropriate 
 
 ### Ethical Concern
 
-ktchn includes a voice assistant that allows users to interact with cooking instructions without touching their devices.
+One of ktchn's main features is the voice cooking assistant, which allows users to interact with the app while cooking.
 
-However, microphone access introduces privacy concerns, as users may not fully understand when speech recognition is active or how their voice data is processed.
+This can be useful when users have messy hands or are busy preparing ingredients. However, using voice recognition also raises privacy concerns because the app needs access to the device's microphone.
+
+Users should understand when the microphone is being used and have control over whether they want to use voice commands.
 
 ### Design Considerations
 
-- Request microphone permission before using speech recognition.
-- Provide a visible microphone control so users can recognise when voice interaction is activated.
-- Allow users to navigate cooking instructions manually without relying on voice commands.
+- Ask for microphone permission before using voice recognition.
+- Provide a microphone button so users can activate voice commands.
+- Allow users to use touchscreen controls instead of voice commands.
 - Avoid collecting or storing voice recordings unnecessarily.
-- Communicate the limitations of speech recognition clearly.
+- Make it clear when voice recognition is active.
 
 ### Current Limitations and Future Improvements
 
-Voice recognition is still experimental, particularly for timer commands and navigation between screens.
+Voice recognition is still being developed, and some commands do not work consistently. For example, voice commands for starting, pausing, resuming, or resetting the cooking timer are not fully functional.
 
-Future development should provide clearer listening indicators, explain whether speech is processed by external services, and improve the reliability of microphone activation.
+In future development, we would improve voice recognition accuracy, provide clearer feedback when the microphone is listening, and make sure users understand how their voice input is processed.
 
 ---
 
@@ -62,48 +66,48 @@ Future development should provide clearer listening indicators, explain whether 
 
 ### Ethical Concern
 
-Users have different physical abilities, technical experience, language backgrounds, and levels of cooking knowledge.
+Not everyone has the same cooking experience, technical knowledge, or physical abilities. Some users may also have difficulty using voice commands because of their accent, speech difficulties, or background noise.
 
-An application that depends entirely on voice recognition or small touchscreen controls may exclude users with speech difficulties, hearing impairments, limited mobility, or different accents.
+Since ktchn is designed for collaborative cooking, we want the app to be accessible to different users rather than relying on only one way of interacting with it.
 
 ### Design Considerations
 
-- Provide both voice and touchscreen interactions.
-- Use clear labels and straightforward cooking instructions.
-- Maintain readable text and appropriate colour contrast.
-- Present tasks in smaller, manageable steps.
+- Provide both voice commands and touchscreen controls.
+- Use simple and clear cooking instructions.
+- Keep the interface easy to understand.
+- Use readable text and appropriate colour contrast.
+- Break cooking instructions into smaller steps.
 - Allow users to repeat instructions when needed.
-- Consider users who are unfamiliar with cooking terminology.
 
-### Current Limitations and Future Improvements
+### Future Improvements
 
-Although ktchn provides multiple interaction methods, accessibility has not been comprehensively evaluated.
+Although we have considered accessibility in our design, more testing would be needed to understand how well the app works for different users.
 
-Future improvements should include testing with users of different abilities, better support for speech recognition across accents, and further evaluation against WCAG accessibility guidelines.
+Future improvements could include better voice recognition for different accents, larger interactive buttons, and further accessibility testing.
 
 ---
 
-## 4. Fairness in Task Assignment and Collaboration
+## 4. Fairness in Task Assignment
 
 ### Ethical Concern
 
-Collaborative cooking should encourage equal participation rather than placing most responsibilities on one group member.
+One of the main problems we identified in collaborative cooking is that responsibilities are not always divided equally.
 
-Automatically or manually assigned tasks may create unfair workloads if differences in cooking experience, task difficulty, and physical ability are not considered.
+Sometimes one person ends up doing most of the cooking while others are unsure what they should be doing. However, simply assigning tasks does not always mean the workload is fair, especially when some tasks are more difficult or take longer than others.
 
 ### Design Considerations
 
-- Make cooking responsibilities visible to all group members.
-- Provide clear individual task instructions.
+- Clearly show which tasks are assigned to each group member.
+- Provide individual cooking instructions.
 - Allow users to request help when they are struggling.
 - Encourage group members to support each other.
-- Consider cooking experience, task complexity, and individual preferences when dividing responsibilities.
+- Consider different cooking abilities and preferences when assigning tasks.
 
-### Current Limitations and Future Improvements
+### Future Improvements
 
-The current task assignment system supports shared responsibilities, but it does not guarantee that tasks are distributed fairly.
+Our current task assignment system helps organise responsibilities, but it does not guarantee that everyone receives an equal workload.
 
-Future development could introduce more flexible task reassignment and consider each member's experience, available time, and preferred responsibilities.
+In future development, we could improve the system by considering task difficulty, estimated completion time, and each member's cooking experience. We could also allow users to reassign tasks more easily during cooking.
 
 ---
 
@@ -111,24 +115,26 @@ Future development could introduce more flexible task reassignment and consider 
 
 ### Ethical Concern
 
-Unlike many digital applications, ktchn is intended to be used in a physical environment involving hot surfaces, sharp utensils, electrical appliances, and food preparation.
+Unlike a typical mobile app, ktchn is used in a kitchen where users may be handling knives, hot pans, boiling water, and other cooking equipment.
 
-Poorly timed notifications, unclear instructions, or excessive screen interaction could distract users and increase the risk of accidents.
+If the app requires too much attention or provides unclear instructions, it could distract users from what they are doing and potentially create safety risks.
+
+This is one of the reasons we wanted to explore hands-free interactions through the voice cooking assistant.
 
 ### Design Considerations
 
-- Provide clear and concise cooking instructions.
-- Reduce unnecessary interaction during active cooking.
-- Use voice assistance to support hands-free interaction.
-- Allow users to move through instructions at their own pace.
-- Encourage communication when tasks involve shared equipment or limited kitchen space.
-- Avoid presenting the application as a replacement for appropriate cooking knowledge and supervision.
+- Keep cooking instructions short and easy to follow.
+- Reduce unnecessary screen interactions during cooking.
+- Provide voice assistance to support hands-free use.
+- Allow users to follow instructions at their own pace.
+- Encourage communication when group members are sharing kitchen equipment.
+- Avoid making users feel pressured to complete tasks too quickly.
 
 ### Current Limitations and Future Improvements
 
-Voice-controlled timer commands are not yet fully functional, so users currently need to rely on manual timer controls.
+Although ktchn includes a cooking timer, its voice-controlled functions are not fully working yet. Users can still manage the timer through the on-screen controls.
 
-Future development should improve timer reliability, provide clearer safety reminders, and test how users interact with the application in realistic cooking environments.
+In future development, we would improve the reliability of voice commands, add clearer safety reminders, and conduct more testing in actual cooking situations to identify possible distractions or risks.
 
 ---
 
@@ -136,23 +142,25 @@ Future development should improve timer reliability, provide clearer safety remi
 
 ### Ethical Concern
 
-ktchn considers cooking preferences and dietary requirements when recommending meals.
+ktchn allows users to select cooking preferences and dietary requirements when choosing a meal.
 
-Incorrect recommendations or incomplete ingredient information could create risks for users with food allergies, intolerances, or specific dietary restrictions.
+However, recipe recommendations may not always be suitable for everyone. This is particularly important for users with allergies, food intolerances, or strict dietary requirements.
+
+Incorrect ingredient information could potentially put users at risk if they rely entirely on the app's recommendations.
 
 ### Design Considerations
 
-- Allow users to specify relevant dietary preferences.
+- Allow users to specify dietary requirements.
+- Consider these preferences when recommending meals.
 - Present recipe information clearly.
-- Avoid assuming that a recommended recipe is automatically safe for every group member.
-- Encourage users to verify ingredients and food labels.
-- Recognise that recipe recommendations may not account for cross-contamination or ingredient substitutions.
+- Encourage users to check ingredients before cooking.
+- Avoid assuming that every recommended recipe is safe for all group members.
 
-### Current Limitations and Future Improvements
+### Future Improvements
 
-Recipe recommendations should not be treated as verified medical or allergy advice.
+In future development, we could improve how dietary requirements are checked against recipe ingredients.
 
-Future improvements could include clearer allergen warnings, ingredient verification, and stronger validation of dietary requirements.
+We could also add clearer allergen warnings and provide more information about possible ingredient substitutions or cross-contamination risks.
 
 ---
 
@@ -160,21 +168,25 @@ Future improvements could include clearer allergen warnings, ingredient verifica
 
 ### Ethical Concern
 
-ktchn uses recipe recommendation functionality and an experimental cooking assistant to support users during meal planning and preparation.
+ktchn uses recipe recommendations to help groups decide what to cook. The app also includes an experimental cooking assistant.
 
-AI-generated or externally sourced information may sometimes be inaccurate, unsuitable, or inconsistent with user preferences.
+However, AI-generated information and recipe recommendations are not always accurate. Sometimes a suggested meal might not match the group's preferences, or cooking advice might be incomplete.
+
+Because of this, users should still be able to make their own decisions rather than relying entirely on the app.
 
 ### Design Considerations
 
-- Allow users to review recipes before selecting them.
-- Present recommendations as suggestions rather than guaranteed suitable choices.
-- Avoid encouraging users to follow potentially unsafe instructions without checking them.
-- Support user decision-making rather than replacing it.
-- Provide understandable explanations for recipe recommendations where possible.
+- Allow users to review recommended recipes before selecting one.
+- Treat recipe recommendations as suggestions rather than guaranteed matches.
+- Provide information that helps users understand their options.
+- Avoid presenting AI-generated responses as always correct.
+- Keep users in control of their cooking decisions.
 
-### Current Limitations and Future Improvements
+### Future Improvements
 
-Future development should improve recommendation accuracy, validate cooking instructions, and introduce clearer error handling when AI-generated responses are unavailable or incorrect.
+We would like to improve the accuracy of recipe recommendations, especially when matching dietary requirements, cuisine preferences, and cooking difficulty.
+
+Future development could also include better validation of AI-generated cooking instructions and clearer error messages when the assistant cannot provide a reliable response.
 
 ---
 
@@ -182,19 +194,25 @@ Future development should improve recommendation accuracy, validate cooking inst
 
 ### Ethical Concern
 
-ktchn's Group Progress feature allows members to see each other's task status and completion progress.
+The Group Progress feature allows users to see what other members are doing and how much of their cooking task they have completed.
 
-Although this improves coordination, it could also create pressure or embarrassment for users who work more slowly or have less cooking experience.
+While this can improve communication and coordination, it could also make some users feel pressured if they are progressing more slowly than others.
+
+We do not want the app to make cooking feel like a competition or make less experienced cooks feel uncomfortable.
 
 ### Design Considerations
 
-- Use progress tracking to support cooperation rather than competition.
-- Avoid ranking group members by speed or productivity.
-- Allow users to request assistance without negative judgement.
-- Encourage shared responsibility and supportive communication.
-- Present progress information in a neutral and constructive way.
+- Focus on teamwork rather than individual performance.
+- Avoid ranking users based on how quickly they complete tasks.
+- Allow users to request help without feeling judged.
+- Make group progress visible to improve coordination.
+- Encourage users to support members who need assistance.
 
-The purpose of group awareness is to help users coordinate their work, not to monitor or criticise individual performance.
+### Future Improvements
+
+We could improve how progress is displayed so it focuses more on what the group needs to complete together, rather than how quickly each individual is working.
+
+We could also introduce more supportive notifications when someone needs help.
 
 ---
 
@@ -202,65 +220,67 @@ The purpose of group awareness is to help users coordinate their work, not to mo
 
 ### Ethical Concern
 
-The shared meal feed introduces additional considerations around consent, respectful communication, and the visibility of user-generated content.
+ktchn includes a shared meal feed where users can post their completed meals, add captions, give ratings, and interact through likes and comments.
 
-Ratings, captions, comments, and member tags could potentially be used to embarrass or exclude other users.
+Although this feature is intended to make the experience more social and enjoyable, it also raises concerns about privacy, consent, and inappropriate content.
+
+For example, users might tag other group members without asking them or leave comments that make someone uncomfortable.
 
 ### Design Considerations
 
-- Encourage respectful comments and interactions.
-- Consider consent before tagging other group members.
-- Avoid exposing unnecessary personal information.
-- Make it clear who can view shared meal posts.
-- Consider how users could edit, remove, or report inappropriate content.
+- Encourage respectful interactions between users.
+- Consider consent when tagging group members.
+- Avoid sharing unnecessary personal information.
+- Consider who can view posts and comments.
+- Allow users to have control over their shared content.
 
-### Current Limitations and Future Improvements
+### Future Improvements
 
-As the feed is part of a university prototype, moderation and privacy controls would need further development before wider public use.
+Since ktchn is still a university prototype, the shared meal feed would need additional privacy and moderation features before being used by a larger audience.
 
-Future versions should include reporting, content removal, and clearer controls over post visibility.
+Future improvements could include reporting inappropriate content, removing posts or comments, and giving users more control over who can see their content.
 
 ---
 
 ## 10. Ethical Considerations During User Testing
 
-Ethical responsibilities also apply to how the application is evaluated.
+Ethical considerations are also important when testing ktchn with participants.
 
-User testing should follow these principles:
+Since our project focuses on how people interact during collaborative cooking, we need to make sure participants feel comfortable and understand what they are being asked to do.
 
-- **Informed consent:** Participants should understand the purpose of the testing before agreeing to participate.
-- **Voluntary participation:** Participants should be able to withdraw without negative consequences.
-- **Privacy:** Personal information and feedback should not be shared unnecessarily.
-- **Respect:** Participants should not be judged based on their cooking experience or technical ability.
-- **Physical safety:** Any practical cooking tests should consider the risks associated with equipment, food preparation, and the kitchen environment.
-- **Responsible reporting:** Evaluation findings should reflect participant feedback accurately rather than selectively presenting positive results.
+The main considerations include:
 
-These principles should guide both current evaluation activities and future testing.
+- **Informed Consent:** Participants should understand the purpose of the testing and agree to take part.
+- **Voluntary Participation:** Participants should be able to stop participating at any time.
+- **Privacy:** Personal information and feedback should be handled responsibly.
+- **Respect:** Participants should not be judged based on their cooking experience or technical abilities.
+- **Physical Safety:** Testing activities should consider the risks of using cooking equipment.
+- **Accurate Reporting:** Feedback should be reported fairly, including both positive and negative findings.
+
+These considerations help make sure that our evaluation process is respectful and does not put unnecessary pressure on participants.
 
 ---
 
 ## 11. Summary of Ethical Priorities
 
-| Ethical Consideration | Design Response | Further Development |
+| Ethical Consideration | Design Response | Future Development |
 |---|---|---|
-| **Privacy and Security** | Shared cooking rooms and limited information collection | Firebase security review, access controls, and data deletion |
-| **Voice Recognition** | Microphone controls and manual alternatives | Clearer consent and reliable listening behaviour |
-| **Accessibility** | Step-by-step instructions and multiple interaction methods | Broader accessibility testing |
-| **Fair Participation** | Visible responsibilities and help requests | More flexible and balanced task assignment |
-| **Kitchen Safety** | Simplified cooking instructions and timer controls | Improved hands-free reliability and safety testing |
-| **Dietary Safety** | Dietary preferences in meal recommendations | Allergen verification and clearer warnings |
-| **Responsible AI** | User-controlled recipe selection | Better recommendation accuracy and validation |
-| **Group Awareness** | Shared progress and assistance features | Reduce pressure and improve supportive feedback |
-| **Shared Meal Feed** | Group-oriented sharing and interactions | Consent, moderation, and privacy controls |
+| **Privacy and Security** | Use room codes and only collect necessary information | Improve Firebase security, access controls, and data deletion |
+| **Voice Recognition** | Provide microphone controls and touchscreen alternatives | Improve voice accuracy, user consent, and timer commands |
+| **Accessibility** | Use clear instructions and multiple interaction methods | Conduct more accessibility testing |
+| **Fair Task Assignment** | Show individual responsibilities and allow help requests | Improve task distribution and reassignment |
+| **Kitchen Safety** | Provide simplified instructions and manual timer controls | Improve hands-free interactions and safety features |
+| **Dietary Safety** | Consider dietary preferences when recommending meals | Add allergen warnings and improve ingredient checking |
+| **Responsible AI** | Allow users to review and select recipes | Improve recommendation accuracy and AI response validation |
+| **Group Awareness** | Show shared progress and allow users to offer help | Improve supportive feedback and reduce pressure |
+| **Shared Meal Feed** | Support meal sharing and group interactions | Add moderation, consent, and privacy controls |
 
 ---
 
 ## Conclusion
 
-Ethical considerations are an important part of ktchn because the application combines digital interaction with real-world collaborative cooking.
+Overall, the main ethical considerations for ktchn are privacy, accessibility, fairness, and safety. Since the app is designed to support people cooking together, we need to make sure it does not create additional problems, such as unfair task distribution, privacy risks, or unnecessary distractions in the kitchen.
 
-Our design aims to support cooperation, accessibility, user autonomy, and safety while reducing confusion during shared cooking activities.
+Throughout the design process, we tried to address these concerns by providing clear task instructions, shared progress tracking, help requests, and different ways for users to interact with the app.
 
-Although the current prototype addresses several of these concerns through its interface and interaction design, further development is needed to strengthen privacy protection, voice recognition reliability, food safety, and accessibility.
-
-By identifying these limitations, we can ensure that future improvements focus not only on adding functionality but also on creating a safer, fairer, and more inclusive collaborative cooking experience.
+However, there are still areas that need improvement, particularly voice recognition, data protection, accessibility, and food safety. These would be important priorities for future development to make ktchn more reliable, inclusive, and suitable for wider use.
