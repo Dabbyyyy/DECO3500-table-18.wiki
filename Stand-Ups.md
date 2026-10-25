@@ -10,4 +10,5 @@ The following meeting notes provide supporting documentation for the team's ongo
 
 - [Meeting Notes - [06/09/2026]](https://github.com/Dabbyyyy/DECO3500-table-18/blob/main/docs/assets/standup%20notes/DECO3500%20Meeting%20Notes%2006.09.docx)
 - [Meeting Notes - [21/08/2026]](https://github.com/Dabbyyyy/DECO3500-table-18/blob/main/docs/assets/standup%20notes/DECO3500%20Meeting%20Notes%2021.8.docx)
+- [Meeting Notes - [24/10/2026]](https://github.com/Dabbyyyy/DECO3500-table-18/blob/main/docs/assets/standup%20notes/DECO3500%20Meeting%20Notes%2024.10.docx)
 
