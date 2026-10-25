@@ -164,29 +164,29 @@ We could also add clearer allergen warnings and provide more information about p
 
 ---
 
-## 7. Responsible Use of AI and Recipe Recommendations
+## 7. Recipe Recommendations and User Choice
 
 ### Ethical Concern
 
-ktchn uses recipe recommendations to help groups decide what to cook. The app also includes an experimental cooking assistant.
+ktchn provides recipe recommendations based on the group's cooking preferences, dietary requirements, and cooking difficulty.
 
-However, AI-generated information and recipe recommendations are not always accurate. Sometimes a suggested meal might not match the group's preferences, or cooking advice might be incomplete.
+However, the recommended recipes may not always match everyone's preferences. For example, a suggested meal might not suit a member's dietary requirements or might be too difficult for the group's cooking experience.
 
-Because of this, users should still be able to make their own decisions rather than relying entirely on the app.
+Because of this, we need to make sure users can review the recommendations and make their own decisions rather than relying entirely on the app.
 
 ### Design Considerations
 
 - Allow users to review recommended recipes before selecting one.
-- Treat recipe recommendations as suggestions rather than guaranteed matches.
-- Provide information that helps users understand their options.
-- Avoid presenting AI-generated responses as always correct.
-- Keep users in control of their cooking decisions.
+- Consider group members' cuisine preferences and dietary requirements.
+- Provide clear recipe information to help users make decisions.
+- Treat recommendations as suggestions rather than guaranteed matches.
+- Allow the group to choose which meal they want to cook.
 
 ### Future Improvements
 
-We would like to improve the accuracy of recipe recommendations, especially when matching dietary requirements, cuisine preferences, and cooking difficulty.
+We would like to improve the accuracy of recipe recommendations, especially when matching different dietary requirements, cuisine preferences, and cooking difficulty.
 
-Future development could also include better validation of AI-generated cooking instructions and clearer error messages when the assistant cannot provide a reliable response.
+Future development could also include better ingredient filtering, clearer explanations of why certain recipes are recommended, and more options for users to adjust their preferences if the suggested meals are not suitable.
 
 ---
 
@@ -271,7 +271,7 @@ These considerations help make sure that our evaluation process is respectful an
 | **Fair Task Assignment** | Show individual responsibilities and allow help requests | Improve task distribution and reassignment |
 | **Kitchen Safety** | Provide simplified instructions and manual timer controls | Improve hands-free interactions and safety features |
 | **Dietary Safety** | Consider dietary preferences when recommending meals | Add allergen warnings and improve ingredient checking |
-| **Responsible AI** | Allow users to review and select recipes | Improve recommendation accuracy and AI response validation |
+| **Recipe Recommendations** | Allow users to review recipes and make their own choices | Improve recommendation accuracy, ingredient filtering, and preference matching |
 | **Group Awareness** | Show shared progress and allow users to offer help | Improve supportive feedback and reduce pressure |
 | **Shared Meal Feed** | Support meal sharing and group interactions | Add moderation, consent, and privacy controls |
 
