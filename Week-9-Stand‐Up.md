@@ -169,34 +169,9 @@ The following issues remain under investigation:
 
 ---
 
-## 9. Team Contributions
-
-| Team Member | Current Contribution |
-| --- | --- |
-| [Name] | [Contribution] |
-| [Name] | [Contribution] |
-| [Name] | [Contribution] |
-| [Name] | [Contribution] |
-| [Name] | [Contribution] |
-
----
-
-## 10. Next Steps
+## 9. Next Steps
 
 - Conduct further high fidelity interactable prototype in Figma and evaluate it.
 - Finalise the core interaction flow of the app.
 - Determine which features are core to the proof-of-concept.
 - Continue the initial development of the functional prototype in react.
-
----
-
-## 11. Stand-up Outcome
-
-This section will be updated after the Week 9 stand-up to record:
-
-- Feedback received from teaching staff.
-- Decisions made during the stand-up.
-- Changes to the project direction.
-- Issues identified.
-- Agreed next steps.
-- Responsibilities assigned to team members thereafter.
