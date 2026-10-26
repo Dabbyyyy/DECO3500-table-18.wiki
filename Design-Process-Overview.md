@@ -148,7 +148,7 @@ Further details are available in our [Ethical Considerations Wiki](https://githu
 |---|---|
 | **Aaradheya** | Literature research, Figma prototyping, poster and pitch |
 | **Ashley** | Research analysis, Figma prototyping, poster and pitch |
-| **Febriani Patricia** | App programming lead, frontend development, Firebase integration and testing |
+| **Febriani Patricia** | App programming lead, frontend development, Firebase integration, testing, final design process and ethic WIKI  |
 | **JJ** | User interviews, application development and design process documentation |
 | **Waii Hiin** | User interviews, application development and collaborative features |
 
