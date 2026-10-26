@@ -159,7 +159,7 @@ All members contributed to discussions, design decisions, and project refinement
 ### Research
 - [Literature Reviews](https://github.com/Dabbyyyy/DECO3500-table-18/tree/main/docs/research/literature%20review)
 - [User Research and Interviews](https://github.com/Dabbyyyy/DECO3500-table-18/tree/main/docs/research/user%20research)
-- [Research References](https://github.com/Dabbyyyy/DECO3500-table-18/blob/main/docs/research/references.md)
+- [Research References](https://github.com/Dabbyyyy/DECO3500-table-18/blob/main/docs/references.md)
 
 ### Design and Evaluation
 - [Experience Requirements](https://github.com/Dabbyyyy/DECO3500-table-18/blob/main/docs/design/requirements.md)
