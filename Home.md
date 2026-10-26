@@ -4,14 +4,15 @@
 **KTCHN — Collaborative Cooking for University Students**  
 **DECO3500 Social & Mobile Computing | Team 18 | Semester 2, 2026**
 
+
 ## Project Artefacts
 
 - [GitHub Repository](https://github.com/Dabbyyyy/DECO3500-table-18)
 - [Prototype Source Code](https://github.com/Dabbyyyy/DECO3500-table-18/tree/main/t18-project-code)
 - [Setup and Usage Guide](https://github.com/Dabbyyyy/DECO3500-table-18/blob/main/README.md)
 - [Android APK](https://github.com/Dabbyyyy/DECO3500-table-18/blob/main/KTCHN.apk)
-- [Tradeshow Conference Poster](https://github.com/Dabbyyyy/DECO3500-table-18/blob/main/assets/tradeshow%20promo%20material/DECO3500%20A2%20Confrence%20Poster.png)
-- [Tradeshow Brochures and Promotional Materials](https://github.com/Dabbyyyy/DECO3500-table-18/tree/main/assets/tradeshow%20promo%20material)
+- [Tradeshow Conference Poster](https://github.com/Dabbyyyy/DECO3500-table-18/blob/main/docs/assets/tradeshow%20promo%20material/DECO3500%20A2%20Confrence%20Poster.png)
+- [Tradeshow Brochures and Promotional Materials](https://github.com/Dabbyyyy/DECO3500-table-18/tree/main/docs/assets/tradeshow%20promo%20material)
 
 ---
 
@@ -47,7 +48,7 @@ The small interview sample informed our design direction but did not represent a
 
 ## 3. Requirements and Design Theory
 
-Based on our findings, we developed [experience requirements](https://github.com/Dabbyyyy/DECO3500-table-18/blob/main/design/requirements.md) covering shared sessions, task management, individual instructions, group progress, hands-free interaction, and assistance between members.
+Based on our findings, we developed [experience requirements](https://github.com/Dabbyyyy/DECO3500-table-18/blob/main/docs/design/requirements.md) covering shared sessions, task management, individual instructions, group progress, hands-free interaction, and assistance between members.
 
 Two collaborative computing concepts guided our approach:
 
@@ -64,7 +65,7 @@ We created our initial prototype using OneNote to explore room joining, meal pre
 
 Some proposed features, including kitchen scanning and personalised voice recognition, were simulated during early evaluation.
 
-[View Low-Fidelity Prototype](https://github.com/Dabbyyyy/DECO3500-table-18/blob/main/design/table%2018%20low%20fi%20prototype.pdf)
+[View Low-Fidelity Prototype](https://github.com/Dabbyyyy/DECO3500-table-18/blob/main/docs/design/table%2018%20low%20fi%20prototype.pdf)
 
 **Figure 1 — Low-Fidelity Prototype**
 
@@ -176,33 +177,37 @@ KTCHN therefore remains a proof-of-concept rather than a fully validated solutio
 
 All members participated in discussions, design decisions, and project refinement.
 
+
 ## 10. Supporting Documentation
 
+Additional research, design materials, and evaluation evidence are available in our GitHub repository.
+
 ### Research
-- [Literature Reviews](https://github.com/Dabbyyyy/DECO3500-table-18/tree/main/research/literature%20review)
-- [User Research and Interviews](https://github.com/Dabbyyyy/DECO3500-table-18/tree/main/research/user%20research)
-- [Research References](https://github.com/Dabbyyyy/DECO3500-table-18/blob/main/research/references.md)
+- [Literature Reviews](https://github.com/Dabbyyyy/DECO3500-table-18/tree/main/docs/research/literature%20review)
+- [User Research and Interviews](https://github.com/Dabbyyyy/DECO3500-table-18/tree/main/docs/research/user%20research)
+- [Interview Questions](https://github.com/Dabbyyyy/DECO3500-table-18/blob/main/docs/research/user%20research/Interview%20Questions%20for%20Domain%20%28OLD%29.docx)
+- [Research References](https://github.com/Dabbyyyy/DECO3500-table-18/blob/main/docs/research/references.md)
 
 ### Design Development
-- [Experience Requirements](https://github.com/Dabbyyyy/DECO3500-table-18/blob/main/design/requirements.md)
-- [Low-Fidelity Prototype](https://github.com/Dabbyyyy/DECO3500-table-18/blob/main/design/table%2018%20low%20fi%20prototype.pdf)
-- [Groupware Time-Space Matrix](https://github.com/Dabbyyyy/DECO3500-table-18/blob/main/assets/images/Groupware%20time%20space%20matrix.png)
-- [3C Collaboration Model](https://github.com/Dabbyyyy/DECO3500-table-18/blob/main/assets/images/3C%20MODEL.png)
+- [Experience Requirements](https://github.com/Dabbyyyy/DECO3500-table-18/blob/main/docs/design/requirements.md)
+- [Low-Fidelity Prototype](https://github.com/Dabbyyyy/DECO3500-table-18/blob/main/docs/design/table%2018%20low%20fi%20prototype.pdf)
+- [Groupware Time-Space Matrix](https://github.com/Dabbyyyy/DECO3500-table-18/blob/main/docs/assets/images/Groupware%20time%20space%20matrix.png)
+- [3C Collaboration Model](https://github.com/Dabbyyyy/DECO3500-table-18/blob/main/docs/assets/images/3C%20MODEL.png)
 
 ### Evaluation and Ethics
-- [Evaluation Documentation](https://github.com/Dabbyyyy/DECO3500-table-18/blob/main/research/user%20research/evaluation.md)
+- [Evaluation Documentation](https://github.com/Dabbyyyy/DECO3500-table-18/blob/main/docs/research/user%20research/evaluation.md)
 - [Ethical Considerations Wiki](https://github.com/Dabbyyyy/DECO3500-table-18/wiki/Ethical-Considerations)
 
-### Stand-Up Records
-- [Meeting Notes — 21 August](https://github.com/Dabbyyyy/DECO3500-table-18/blob/main/assets/standup%20notes/DECO3500%20Meeting%20Notes%2021.8.docx)
-- [Meeting Notes — 6 September](https://github.com/Dabbyyyy/DECO3500-table-18/blob/main/assets/standup%20notes/DECO3500%20Meeting%20Notes%2006.09.docx)
-- [Meeting Notes — 24 October](https://github.com/Dabbyyyy/DECO3500-table-18/blob/main/assets/standup%20notes/DECO3500%20Meeting%20Notes%2024.10.docx)
+### Stand-Up and Meeting Records
+- [Meeting Notes — 21 August](https://github.com/Dabbyyyy/DECO3500-table-18/blob/main/docs/assets/standup%20notes/DECO3500%20Meeting%20Notes%2021.8.docx)
+- [Meeting Notes — 6 September](https://github.com/Dabbyyyy/DECO3500-table-18/blob/main/docs/assets/standup%20notes/DECO3500%20Meeting%20Notes%2006.09.docx)
+- [Meeting Notes — 24 October](https://github.com/Dabbyyyy/DECO3500-table-18/blob/main/docs/assets/standup%20notes/DECO3500%20Meeting%20Notes%2024.10.docx)
 
 ### Prototype and Promotional Materials
 - [Application Source Code](https://github.com/Dabbyyyy/DECO3500-table-18/tree/main/t18-project-code)
 - [Android APK](https://github.com/Dabbyyyy/DECO3500-table-18/blob/main/KTCHN.apk)
-- [Conference Poster](https://github.com/Dabbyyyy/DECO3500-table-18/blob/main/assets/tradeshow%20promo%20material/DECO3500%20A2%20Confrence%20Poster.png)
-- [Tradeshow Promotional Materials](https://github.com/Dabbyyyy/DECO3500-table-18/tree/main/assets/tradeshow%20promo%20material)
+- [Conference Poster](https://github.com/Dabbyyyy/DECO3500-table-18/blob/main/docs/assets/tradeshow%20promo%20material/DECO3500%20A2%20Confrence%20Poster.png)
+- [Tradeshow Promotional Materials](https://github.com/Dabbyyyy/DECO3500-table-18/tree/main/docs/assets/tradeshow%20promo%20material)
 
 ---
 
