@@ -1,433 +1,181 @@
 
 # Design Process Overview
 
-## 1. Introduction
+**KTCHN — Collaborative Cooking for University Students**  
+**DECO3500 | Team 18 | Semester 2, 2026**
 
-**ktchn** is a collaborative cooking application developed by Table 18 for DECO3500 at the University of Queensland.
+## Project Artefacts
 
-Our project explores how interactive technology can help university students coordinate cooking activities when preparing meals together in a shared kitchen.
-
-Throughout the semester, we used research, interviews, prototyping, implementation, and evaluation to develop our design. Our main focus gradually shifted from general cooking habits to the specific challenges of **organising responsibilities, following instructions, and supporting each other during cooking**.
-
-This page outlines our design process, key decisions, feedback, and lessons learned.
+- [GitHub Repository](https://github.com/Dabbyyyy/DECO3500-table-18)
+- [Application Source Code](https://github.com/Dabbyyyy/DECO3500-table-18/tree/main/t18-project-code)
+- [Setup and Usage Guide](https://github.com/Dabbyyyy/DECO3500-table-18/blob/main/t18-project-code/README.md)
+- [Android APK](https://github.com/Dabbyyyy/DECO3500-table-18/blob/main/KTCHN.apk)
+- [Tradeshow Poster and Promotional Materials](https://github.com/Dabbyyyy/DECO3500-table-18/tree/main/docs/assets/tradeshow%20promo%20material)
 
 ---
 
-## 2. Identifying the Problem
+## 1. Design Opportunity
 
-### Initial Design Opportunity
+KTCHN is a collaborative cooking application designed to help university students coordinate meal preparation in shared kitchens.
 
-We initially explored several issues related to university students and cooking:
+Initially, we explored independent living, healthy eating, meal planning, and cultural food exchange. However, our research revealed a more specific challenge: students often struggle to organise responsibilities when cooking together.
 
-- Adjusting to independent living.
-- Developing healthier eating habits.
-- Planning and preparing shared meals.
-- Learning about different cultures through food.
-- Coordinating cooking activities with other people.
+Common issues included unclear task assignments, uneven workloads, limited equipment, and difficulty accessing recipes with occupied hands.
 
-After reviewing our research and interview findings, we decided to focus on **collaborative cooking coordination**.
-
-### Our Main Problem
-
-When students cook together, they may experience difficulties such as:
-
-- Not knowing who is responsible for each task.
-- Having one experienced cook do most of the work.
-- Struggling to follow instructions while their hands are occupied.
-- Sharing limited kitchen space and equipment.
-- Not knowing when another group member needs assistance.
-
-These challenges helped us identify an opportunity to support existing communication and teamwork rather than replace them.
-
-### Our Design Goal
+**Our design question:**
 
 > How might we help university students coordinate cooking responsibilities and support each other while preparing a meal together?
 
-Our goal was to make collaborative cooking more organised, accessible, and enjoyable without making the application the centre of the social experience.
+Our goal was to improve coordination while maintaining natural face-to-face interaction.
 
----
+## 2. Research and User Insights
 
-## 3. Research and User Interviews
+Our literature research explored cooking as both a practical and social activity. Drawing on Paay et al. and Grimes and Harper, we considered how technology could support cooperation without interrupting social interaction.
 
-### 3.1 Literature Research
+We also conducted user interviews, including a second round involving three participants.
 
-Our early research helped us understand cooking as both a practical and social activity.
-
-Aaradheya's research explored the transition to independent living, cooking difficulties, and opportunities for students to learn from their friends.
-
-Febriani's research focused on the social experience of cooking, including communication, cooperation, and physical interaction in shared kitchens.
-
-Drawing on Paay et al. and Grimes and Harper, we considered how technology could support social cooking without interrupting the natural interaction between participants.
-
-**Key takeaway:** Our application needed to provide useful coordination support while allowing users to continue communicating naturally.
-
-### 3.2 User Interviews
-
-We conducted interviews to understand how students currently cook together and what challenges they experience.
-
-Our second round of interviews was synthesised across three participants.
-
-| Research Finding | Design Implication |
+| Research Finding | Design Response |
 |---|---|
-| Cooking roles were often decided informally | Provide clearer task responsibilities |
-| Experienced cooks sometimes completed more work | Support task distribution and reassignment |
-| Limited kitchen equipment affected coordination | Consider available equipment during planning |
-| Group members worked at different speeds | Provide shared progress visibility |
-| Using phone recipes was difficult with messy hands | Explore hands-free interaction |
-| Different food preferences affected meal choices | Include individual cooking preferences |
+| Cooking responsibilities were unclear | Task assignment and claiming |
+| Experienced cooks completed more work | Task reassignment and assistance |
+| Members worked at different speeds | Shared progress tracking |
+| Phone recipes were difficult to use while cooking | Voice commands and text-to-speech |
+| Food preferences varied | Individual cooking preferences |
+| Equipment availability affected coordination | Equipment selection |
 
-Although cultural food exchange was mentioned, it was not identified as a major unmet need in these interviews.
+These findings shifted our focus from general cooking experiences to practical collaboration.
 
-This encouraged us to focus on practical coordination during cooking rather than making cultural exchange our primary feature.
+Our interview sample was small, so the findings informed our design rather than representing all university students.
 
-**Research limitation:** Our interview sample was small, so the findings informed our design direction rather than representing every university student's experience.
+## 3. Requirements and Design Theory
 
-### 3.3 Experience Requirements
+We developed [experience requirements](https://github.com/Dabbyyyy/DECO3500-table-18/blob/main/docs/design/requirements.md) covering shared cooking sessions, task coordination, individual instructions, group awareness, hands-free interaction, assistance, and kitchen constraints.
 
-Based on our research, we developed experience requirements to guide the design.
+Two concepts guided our design:
 
-Our application should:
+**Groupware Time-Space Matrix:** KTCHN supports same-place, same-time collaboration, where students cook together while using separate devices.
 
-1. Allow multiple students to participate in a shared cooking session.
-2. Help users establish cooking responsibilities.
-3. Support adjustments to task assignments.
-4. Provide visibility of individual and group progress.
-5. Give each member instructions relevant to their tasks.
-6. Support hands-free access to cooking instructions.
-7. Allow members to request or offer assistance.
-8. Consider physical kitchen constraints, including space and equipment.
+**3C Collaboration Model:** Communication occurs through discussion and help requests, coordination through task assignments and progress tracking, and cooperation through preparing a shared meal.
 
-These requirements became the foundation for our prototypes and implementation.
+These concepts helped us design an application that supports existing teamwork rather than replacing it.
 
----
+## 4. Prototyping and Design Development
 
-## 4. Design Theories and Concepts
+### 4.1 Low-Fidelity Prototype
 
-We used concepts from collaborative interaction design to understand how ktchn could support teamwork.
+We created an initial OneNote prototype exploring room joining, meal preferences, task selection, Cooking Mode, voice interaction, and group progress.
 
-### Groupware Time-Space Matrix
-
-ktchn primarily supports **same-place, same-time collaboration**.
-
-Group members cook together in the same kitchen while interacting with the application on their own devices.
-
-The application supports coordination, but the actual cooking and communication still happen in the physical environment.
-
-### The 3C Collaboration Model
-
-The 3C model helped us consider three important aspects of collaborative cooking.
-
-| Concept | Application in ktchn |
-|---|---|
-| Communication | Members discuss meals, responsibilities, and assistance |
-| Coordination | The app supports task assignments and cooking progress |
-| Cooperation | Members prepare the same meal and help each other complete tasks |
-
-**Awareness** connects these activities through the Group Progress feature, which allows members to understand what others are doing.
-
-These concepts helped us design a system that supports teamwork rather than simply displaying a recipe.
-
----
-
-## 5. Early Design and Prototyping
-
-### 5.1 Low-Fidelity Prototype
-
-We initially developed a low-fidelity prototype using OneNote.
-
-The prototype explored the overall cooking journey, including:
-
-- Creating and joining a cooking group.
-- Selecting meal preferences.
-- Choosing or claiming tasks.
-- Following individual cooking instructions.
-- Using voice controls.
-- Helping other group members.
-- Viewing shared progress.
-
-At this stage, some interactions, including kitchen scanning and personalised voice controls, were simulated rather than implemented.
-
-The low-fidelity prototype helped us identify gaps between screens and understand how users would move through the cooking process.
+Some features, including kitchen scanning and personalised voice recognition, were simulated during early development.
 
 **Figure 1 — Low-Fidelity Prototype**
 
-<img width="596" height="482" alt="image" src="https://github.com/user-attachments/assets/be4752b7-4945-42a1-b043-ef06f8a8f841" />
+<img width="596" alt="Low-fidelity prototype" src="https://github.com/user-attachments/assets/be4752b7-4945-42a1-b043-ef06f8a8f841" />
 
-*Early sketches showing task selection, Cooking Mode, and Group Progress. These represent an initial concept rather than the final interface.*
+*Figure 1. Early sketches exploring task selection, Cooking Mode, and Group Progress.*
 
-### 5.2 Moving to Figma
+[View Full Low-Fidelity Prototype](https://github.com/Dabbyyyy/DECO3500-table-18/blob/main/docs/design/table%2018%20low%20fi%20prototype.pdf)
 
-After exploring the initial workflow, we developed the interaction and visual design in Figma.
+### 4.2 High-Fidelity Prototype
 
-This allowed us to improve:
-
-- Navigation between screens.
-- Visual hierarchy and readability.
-- Task selection and assignment.
-- Cooking instruction layouts.
-- Group progress presentation.
-- Consistency between components.
-
-The Figma prototype helped us communicate the design more clearly and prepare for implementation.
+We developed our designs further in Figma, improving navigation, readability, visual consistency, and the cooking workflow.
 
 [View Our Figma Prototype](https://www.figma.com/design/3OTwrEJZ7nNwccutJz0rSv/Table-18?node-id=0-1&p=f)
 
----
+## 5. Evaluation and Design Iteration
 
-## 6. Prototype Evaluation and Design Iteration
+We conducted internal walkthroughs with five team members on 15 and 18 September. These formative evaluations helped us identify usability issues and reconsider technically ambitious features.
 
-We conducted internal walkthroughs with five team members on **15 and 18 September**.
-
-These evaluations were informed by our interviews and literature research.
-
-They were formative internal reviews, not independent usability tests.
-
-### Key Design Decisions
-
-| Initial Idea or Issue | Design Decision | Reason |
+| Initial Design | Final Decision | Reason |
 |---|---|---|
-| Users needed to negotiate responsibilities before cooking | Introduce initial task allocation | Reduce confusion at the start of cooking |
-| Users might want different responsibilities | Explore task swapping and reassignment | Preserve flexibility and user choice |
-| Personalised voice recognition was technically ambitious | Use selectable, named voice helpers | Make voice interaction more practical to implement |
-| The joining process was unclear | Explore a nearby-friends map | Help users understand how to connect with others |
+| Nearby-friends map | Room-code joining | Simpler group connection |
+| Mutual approval for task swapping | Direct task reassignment | Greater flexibility |
+| Personalised voice recognition | Named voice helpers | More practical implementation |
+| Automatic kitchen scanning | Manual equipment selection | Reduced technical complexity |
 
-Not all early ideas were included in the final implementation.
+These changes allowed us to maintain the main collaborative cooking experience while considering usability and implementation constraints.
 
-For example, the nearby-friends map was replaced with a simpler room-code system, and the proposed mutually approved task-swapping process became a more direct task reassignment approach.
+## 6. Working Prototype
 
-These changes reflect how our design evolved as we considered usability and technical feasibility.
+KTCHN was developed using React, Firebase Realtime Database, and Capacitor for Android.
 
----
+The main workflow includes:
 
-## 7. Developing the Working Prototype
+1. **Room Joining:** Create or join a shared cooking session.
+2. **Preferences:** Enter individual food preferences.
+3. **Meal Selection:** Choose from recommended recipes.
+4. **Task Setup:** Assign, claim, or reassign responsibilities.
+5. **Cooking Mode:** Follow individual step-by-step instructions.
+6. **Group Progress:** Track progress and request or offer help.
+7. **Completion:** Finish the cooking session and interact with the shared meal feed.
 
-After evaluating our early designs, we developed ktchn as a React application with Firebase Realtime Database and an Android build.
+Firebase synchronises shared cooking information across devices. Recipe recommendations use local data with rule-based filtering and scoring, while voice commands and text-to-speech support hands-free interaction.
 
-### 7.1 Main Application Workflow
+[View Application Source Code](https://github.com/Dabbyyyy/DECO3500-table-18/tree/main/t18-project-code)
 
-The current prototype follows this general journey:
+## 7. Tradeshow Evaluation
 
-1. **Create or Join Room** — Users create a shared cooking session or join using a room code.
-2. **Cooking Preferences** — Members enter their individual food preferences.
-3. **Meal Selection** — The group reviews recommended meals and selects a recipe.
-4. **Task Setup** — Cooking responsibilities are assigned or claimed.
-5. **Cooking Mode** — Each member follows their individual cooking instructions.
-6. **Group Progress** — Members check progress and request or offer assistance.
-7. **Cooking Completion** — Members finish their assigned tasks and complete the session.
-8. **Shared Meal Feed** — Users can interact with completed meal posts.
-
-### 7.2 Key Implementation Decisions
-
-| Feature | Implementation |
-|---|---|
-| Shared cooking sessions | Room codes and Firebase synchronisation |
-| Meal recommendations | Local recipe database with rule-based filtering and scoring |
-| Cooking responsibilities | Task assignment, claiming, releasing, and reassignment |
-| Individual instructions | Step-by-step Cooking Mode |
-| Group awareness | Shared progress and help requests |
-| Hands-free interaction | Named voice commands and text-to-speech |
-| Kitchen constraints | Equipment selection |
-| Android prototype | React application packaged using Capacitor |
-
-### 7.3 Changes from Earlier Designs
-
-During implementation, we adjusted several features.
-
-**Room Joining**
-
-We replaced the proposed nearby-friends map with room codes because they provide a more straightforward way to connect devices within a cooking group.
-
-**Task Assignment**
-
-The current system supports initial task distribution and allows users to claim, release, or reassign tasks.
-
-This is different from our earlier idea of requiring mutual approval for every swap.
-
-**Kitchen Equipment**
-
-Instead of automatically scanning the kitchen, users can indicate available equipment.
-
-This makes kitchen constraints easier to represent within the prototype.
-
-**Voice Interaction**
-
-Users can navigate cooking instructions using named voice commands, with touchscreen controls available as an alternative.
-
-However, voice recognition and timer commands still have reliability limitations.
-
-These decisions helped us maintain the main collaborative cooking workflow while working within the project's development constraints.
-
----
-
-## 8. Tradeshow Evaluation and Feedback
-
-We presented ktchn at the DECO3500 tradeshow using our prototype, printed interface screens, kitchen utensils, model ingredients, and research posters.
-
-The physical props helped communicate how the application would be used in a shared cooking environment.
+We demonstrated KTCHN at the Week 12 tradeshow using our prototype, printed interface screens, kitchen utensils, model ingredients, and research posters.
 
 **Figure 2 — Tradeshow Setup**
 
-<img width="692" height="515" alt="image" src="https://github.com/user-attachments/assets/20989c01-30e1-49e7-8ba8-cd6c4fe61f1b" />
+<img width="600" alt="KTCHN tradeshow setup" src="https://github.com/user-attachments/assets/20989c01-30e1-49e7-8ba8-cd6c4fe61f1b" />
 
-*Our tradeshow setup combined the digital prototype with cooking-related props to demonstrate the intended experience.*
+*Figure 2. Our tradeshow demonstration combined the digital prototype with physical cooking props.*
 
-### Feedback Received
+We collected feedback from Teams 10, 11, 12, 13, 16, and 17.
 
-Our evaluation record included feedback from Teams **10, 11, 12, 13, 16, and 17**.
+Reviewers recognised the usefulness of task sharing and progress visibility. However, they also questioned whether structured tasks improved social interaction and whether the shared meal feed supported our main design goal.
 
-| Feedback Theme | What We Learned |
+Additional concerns included voice reliability, different cooking abilities, late arrivals, and limited equipment. One reviewer experienced a failed voice timer command.
+
+This feedback highlighted that working features do not necessarily demonstrate fair workloads or improved collaboration.
+
+## 8. Limitations and Future Development
+
+Our prototype has not been evaluated throughout a complete cooking session in a real kitchen.
+
+Current limitations include voice recognition reliability, task fairness, equipment constraints, and uncertainty about how the application affects natural communication.
+
+Future evaluation should involve students cooking together using separate devices, with observations and interviews examining coordination, workload, interruptions, and group interaction.
+
+We also considered privacy, microphone consent, accessibility, dietary safety, and social pressure from progress tracking.
+
+Further details are available in our [Ethical Considerations Wiki](https://github.com/Dabbyyyy/DECO3500-table-18/wiki/Ethical-Considerations).
+
+## 9. Team Contributions
+
+| Team Member | Contributions |
 |---|---|
-| Task sharing | Reviewers recognised the value of clearer responsibilities |
-| Group progress | Progress visibility was seen as a useful coordination feature |
-| Social interaction | Reviewers questioned whether structured tasks encouraged meaningful interaction |
-| Shared meal feed | Some questioned its relationship to the main cooking experience |
-| Real-time synchronisation | Reviewers wanted clearer demonstrations of updates across devices |
-| Voice interaction | Reliability remained a concern, including a failed voice timer command |
-| Kitchen constraints | Late arrivals, different skill levels, flat batteries, and shared equipment needed consideration |
+| **Aaradheya** | Literature research, Figma prototyping, poster and pitch |
+| **Ashley** | Research analysis, Figma prototyping, poster and pitch |
+| **Febriani Patricia** | App programming lead, frontend development, Firebase integration and testing |
+| **JJ** | User interviews, application development and design process documentation |
+| **Waii Hiin** | User interviews, application development and collaborative features |
 
-### Reflection on Feedback
+All members contributed to discussions, design decisions, and project refinement.
 
-The tradeshow helped us identify the difference between demonstrating a working feature and proving that it improves the cooking experience.
-
-For example, showing task assignments does not automatically mean the workload is fair.
-
-Similarly, displaying group progress does not necessarily mean everyone feels supported or included.
-
-This feedback encouraged us to think more critically about how the application would work during a real cooking session.
-
----
-
-## 9. Design Challenges and Limitations
-
-### 9.1 Balancing Structure and Flexibility
-
-One of our main design challenges was deciding how much structure the app should provide.
-
-Task assignment can make responsibilities clearer, but cooking is not always predictable.
-
-Members may have different skill levels, complete tasks at different speeds, or need assistance.
-
-Our current initial task distribution does not measure fairness based on cooking ability or actual workload.
-
-Although reassignment provides flexibility, further evaluation is needed to understand how groups negotiate responsibilities.
-
-### 9.2 Voice Recognition Reliability
-
-Voice interaction is useful when users have occupied hands.
-
-However, background noise, different accents, and device limitations can affect recognition.
-
-Our prototype provides touchscreen controls as an alternative, but the voice interaction still needs further improvement.
-
-### 9.3 Physical Kitchen Constraints
-
-Real kitchens have limited space, equipment, and working surfaces.
-
-Our prototype considers available equipment, but it has not been fully evaluated during an entire real cooking session.
-
-### 9.4 Social Interaction
-
-Our intention was to support communication rather than replace it.
-
-However, we still need to understand whether ktchn improves collaboration compared with students simply discussing responsibilities without an app.
-
-This remains an important question for future evaluation.
-
----
-
-## 10. Ethical Considerations
-
-We also considered ethical issues that could affect the experience of collaborative cooking.
-
-These include:
-
-- **Privacy:** Protecting user information and cooking preferences.
-- **Microphone consent:** Making voice interaction optional and understandable.
-- **Accessibility:** Providing touchscreen alternatives to voice commands.
-- **Task fairness:** Avoiding assumptions that an equal number of tasks means equal effort.
-- **Food safety:** Making dietary and ingredient information clear.
-- **Social pressure:** Ensuring progress tracking encourages assistance rather than judging slower members.
-- **Shared content:** Considering privacy and consent when sharing meal posts.
-
-These considerations influenced our design decisions and identified areas for further improvement.
-
-For more information, see our [Ethical Considerations Wiki](https://github.com/Dabbyyyy/DECO3500-table-18/wiki/Ethical-Considerations).
-
----
-
-## 11. Future Development and Evaluation
-
-Our main priority for future development is to evaluate ktchn during a complete cooking session in a real shared kitchen.
-
-A future study could involve students cooking together using separate devices and comparing the experience with their usual coordination methods.
-
-We would like to investigate:
-
-- Whether task assignment reduces confusion.
-- Whether group members feel their responsibilities are fair.
-- How often users need to request assistance.
-- Whether voice commands work reliably during cooking.
-- How equipment and kitchen space affect collaboration.
-- Whether progress visibility feels supportive or creates pressure.
-- Whether ktchn improves social interaction or introduces unnecessary interruptions.
-
-Observation and follow-up interviews could help us understand these issues.
-
-**This real-kitchen study is proposed future work and has not yet been completed.**
-
----
-
-## 12. Team Contributions
-
-The project involved contributions from different team members across research, design, development, and evaluation.
-
-| Area | Contributors |
-|---|---|
-| User interviews | JJ and Waii Hiin |
-| Research analysis | Ashley, Aaradheya, and Febriani Patricia |
-| Figma prototyping | Ashley and Aaradheya |
-| Poster and pitch preparation | Ashley and Aaradheya |
-| Application development | Febriani Patricia, JJ, and Waii Hiin |
-| Testing | Febriani Patricia |
-| Design process overview | JJ |
-
-The team collaborated throughout the semester to develop and refine ktchn.
-
----
-
-## 13. Supporting Documentation
-
-The following materials provide further information about our research, design decisions, and implementation.
+## Supporting Documentation
 
 ### Research
-- Literature research summaries.
-- Second-round interview analysis.
-- Research readings and references.
+- [Literature Reviews](https://github.com/Dabbyyyy/DECO3500-table-18/tree/main/docs/research/literature%20review)
+- [User Research and Interviews](https://github.com/Dabbyyyy/DECO3500-table-18/tree/main/docs/research/user%20research)
+- [Research References](https://github.com/Dabbyyyy/DECO3500-table-18/blob/main/docs/research/references.md)
 
-### Design Development
-- Experience requirements.
-- OneNote low-fidelity prototype.
-- Figma designs.
-- Week 9 progress documentation.
+### Design and Evaluation
+- [Experience Requirements](https://github.com/Dabbyyyy/DECO3500-table-18/blob/main/docs/design/requirements.md)
+- [Low-Fidelity Prototype](https://github.com/Dabbyyyy/DECO3500-table-18/blob/main/docs/design/table%2018%20low%20fi%20prototype.pdf)
+- [Evaluation Documentation](https://github.com/Dabbyyyy/DECO3500-table-18/blob/main/docs/research/user%20research/evaluation.md)
+- [Meeting and Stand-Up Records](https://github.com/Dabbyyyy/DECO3500-table-18/tree/main/docs/assets/standup%20notes)
 
-### Evaluation
-- Prototype evaluation.
-- Tradeshow feedback.
-- Ethical considerations.
-
-### Implementation
-- [GitHub Repository](https://github.com/Dabbyyyy/DECO3500-table-18)
+### Implementation and Promotion
 - [Application README](https://github.com/Dabbyyyy/DECO3500-table-18/blob/main/t18-project-code/README.md)
 - [Android APK](https://github.com/Dabbyyyy/DECO3500-table-18/blob/main/KTCHN.apk)
+- [Tradeshow Materials](https://github.com/Dabbyyyy/DECO3500-table-18/tree/main/docs/assets/tradeshow%20promo%20material)
 
 ---
 
 ## Conclusion
 
-Our design process began with a broad exploration of student cooking habits and gradually developed into a more focused collaborative cooking application.
+KTCHN evolved from exploring general student cooking experiences into a collaborative application focused on task coordination, shared awareness, and hands-free interaction.
 
-Through research, prototyping, implementation, and evaluation, we identified opportunities to support task coordination, individual instructions, hands-free interaction, and shared progress.
-
-The current prototype demonstrates these ideas through a connected cooking experience. However, further testing is required to determine how effectively ktchn supports fairness, communication, and collaboration during real cooking activities.
-
-Our project highlights the importance of designing technology that supports existing social interaction rather than unnecessarily replacing it.
+Research, prototyping, and evaluation helped us refine our design. Further testing is needed to determine how effectively KTCHN supports fair and meaningful collaboration in real kitchens.
