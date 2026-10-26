@@ -186,7 +186,7 @@ Additional research, design materials, and evaluation evidence are available in 
 - [Literature Reviews](https://github.com/Dabbyyyy/DECO3500-table-18/tree/main/docs/research/literature%20review)
 - [User Research and Interviews](https://github.com/Dabbyyyy/DECO3500-table-18/tree/main/docs/research/user%20research)
 - [Interview Questions](https://github.com/Dabbyyyy/DECO3500-table-18/blob/main/docs/research/user%20research/Interview%20Questions%20for%20Domain%20%28OLD%29.docx)
-- [Research References](https://github.com/Dabbyyyy/DECO3500-table-18/blob/main/docs/research/references.md)
+- [Research References](https://github.com/Dabbyyyy/DECO3500-table-18/blob/main/docs/references.md)
 
 ### Design Development
 - [Experience Requirements](https://github.com/Dabbyyyy/DECO3500-table-18/blob/main/docs/design/requirements.md)
