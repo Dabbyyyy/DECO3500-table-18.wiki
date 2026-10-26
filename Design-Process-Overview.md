@@ -170,7 +170,7 @@ This allowed us to improve:
 
 The Figma prototype helped us communicate the design more clearly and prepare for implementation.
 
-**Figma Prototype:** Add the team's Figma design link here.
+[View Our Figma Prototype](https://www.figma.com/design/3OTwrEJZ7nNwccutJz0rSv/Table-18?node-id=0-1&p=f)
 
 ---
 
